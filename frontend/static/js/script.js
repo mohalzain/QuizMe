@@ -71,8 +71,8 @@ topicForm.addEventListener("submit", async function (e) {
 
   try {
     const data = await getQuestions(topic);
-    questions = data['data']; 
-    console.log(questions[0])
+    questions = data['data']['questions']; 
+    console.log(questions)
     current = 0;
     showQuestion();
     showScreen("question");
